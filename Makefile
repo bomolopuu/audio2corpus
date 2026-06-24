@@ -1,5 +1,8 @@
 install:
 	@pip install -e .
+
+run_ui:
+	streamlit run streamlit_app.py
   
 gar_creation:
   gcloud auth configure-docker ${GCP_REGION}-docker.pkg.dev

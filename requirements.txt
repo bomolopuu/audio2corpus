@@ -6,6 +6,11 @@ uvicorn
 torch
 os
 
+# Streamlit UI
+streamlit
+pydub
+pandas
+
 # Fine-tune
 jupyter
 evaluate
